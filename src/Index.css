@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@1,200&family=Roboto&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base{
+    html{
+        @apply bg-slate-700 text-white text-[0.9rem];
+        font-family: 'Roboto', sans-serif;    
+    }
+    
+    div>button{
+        @apply rounded-lg h-full w-2/5 flex flex-row items-center justify-center
+    }
+    h2{
+        @apply text-base font-medium overflow-ellipsis line-clamp-1
+    }
+    h3{
+        @apply text-sm font-light whitespace-normal overflow-ellipsis line-clamp-1
+    }
+    #plus{
+        @apply h-[22px] ml-1 mt-[4px] rounded-lg
+    }
+
+    input{
+        @apply rounded-md shadow-sm
+    }
+
+    textarea{
+        @apply rounded-md shadow-sm
+    }
+}

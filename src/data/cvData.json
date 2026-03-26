@@ -1,0 +1,599 @@
+[
+    {
+        "id": 1,
+        "personName": "Kristine Smith",
+        "image": "Kristine.jpeg",
+        "positions": [
+            "Business Analyst",
+            "Data Scientist"
+        ],
+        "about": [
+            "I am a seasoned professional with a strong background in both business analysis and data science.",
+            "Over 8 years of experience as a data scientist, working on diverse projects that involved data analysis, machine learning, and statistical modeling.",
+            "Additionally, I have 3 years of experience as a business analyst, where I honed my skills in understanding business needs and translating them into actionable insights.",
+            "I hold a Masters in Data Science and Business Mathematics, equipping me with a solid foundation for solving complex business problems through data-driven approaches."
+        ],
+        "interests": [
+            "Drawing",
+            "Painting",
+            "Dancing"
+        ],
+        "education": {
+            "degree": "Masters in Data Science and Business Mathematics",
+            "institution": "Oxford University",
+            "graduationYear": "2012"
+        },
+        "experience": [
+            {
+                "title": "Senior Data Scientist",
+                "company": "Data Innovators Inc.",
+                "duration": "2015 - 2023",
+                "responsibilities": [
+                    "Led a team of data scientists in developing innovative solutions for clients.",
+                    "Conducted exploratory data analysis and implemented machine learning algorithms.",
+                    "Collaborated with cross-functional teams to integrate data insights into business strategies."
+                ]
+            },
+            {
+                "title": "Business Analyst",
+                "company": "Business Solutions Co.",
+                "duration": "2012 - 2015",
+                "responsibilities": [
+                    "Gathered and analyzed business requirements, translating them into functional specifications.",
+                    "Collaborated with stakeholders to ensure alignment between business goals and technology solutions.",
+                    "Facilitated workshops and meetings to elicit requirements and provide project updates."
+                ]
+            }
+        ],
+        "skills": [
+            "Data Analysis",
+            "Machine Learning",
+            "Statistical Modeling",
+            "Business Analysis",
+            "Data Visualization",
+            "Python",
+            "SQL"
+        ],
+        "certifications": [
+            "Certified Data Scientist",
+            "Business Analysis Professional (CBAP)"
+        ],
+        "phoneNumbers": [
+            "123-456-7890",
+            "987-654-3210"
+        ]
+    },
+    {
+        "id": 2,
+        "personName": "James Ford",
+        "image": "James.jpeg",
+        "positions": [
+            "Illustrator",
+            "3D Artist"
+        ],
+        "about": [
+            "I am a creative professional specializing in illustration and 3D artistry.",
+            "With 3 years of experience as an illustrator, I have worked on various projects, bringing ideas to life through visual storytelling.",
+            "In my 3 years as a 3D artist, I have contributed to the creation of immersive and visually stunning environments."
+        ],
+        "interests": [
+            "Drawing",
+            "Pottery"
+        ],
+        "education": {
+            "degree": "Bachelor of Fine Arts in Illustration",
+            "institution": "Art Institute",
+            "graduationYear": "2015"
+        },
+        "experience": [
+            {
+                "title": "Illustrator",
+                "company": "Creative Studios LLC",
+                "duration": "2018 - Present",
+                "responsibilities": [
+                    "Conceptualized and created illustrations for a variety of projects, including books, marketing materials, and digital media.",
+                    "Collaborated with clients to understand their vision and deliver creative solutions."
+                ]
+            },
+            {
+                "title": "3D Artist",
+                "company": "Virtual Realities Inc.",
+                "duration": "2015 - 2018",
+                "responsibilities": [
+                    "Contributed to the development of 3D models and environments for virtual reality experiences.",
+                    "Collaborated with cross-functional teams to ensure the integration of 3D assets into interactive applications."
+                ]
+            }
+        ],
+        "skills": [
+            "Illustration",
+            "3D Modeling",
+            "Texturing",
+            "Digital Art",
+            "Adobe Creative Suite"
+        ],
+        "certifications": [
+            "Certified Illustrator",
+            "Advanced 3D Modeling"
+        ],
+        "phoneNumbers": [
+            "111-222-3333"
+        ]
+    },
+    {
+        "id": 3,
+        "personName": "Jamie Carrie",
+        "image": "Jamie.jpeg",
+        "positions": [
+            "Full Stack Developer",
+            "DevOps Engineer"
+        ],
+        "about": [
+            "I am a highly skilled full-stack developer with 12 years of experience in creating robust and scalable web applications.",
+            "With a focus on React and Node.js, I have contributed to the development of various projects, showcasing my proficiency in both front-end and back-end technologies.",
+            "I have 4 years of experience as both a front-end and back-end developer, allowing me to understand the entire development lifecycle."
+        ],
+        "interests": [
+            "Reading",
+            "Traveling",
+            "Photography"
+        ],
+        "education": {
+            "degree": "Bachelor of Science in Computer Science",
+            "institution": "Tech University",
+            "graduationYear": "2008"
+        },
+        "experience": [
+            {
+                "title": "Lead Full Stack Developer",
+                "company": "Tech Innovations Ltd.",
+                "duration": "2010 - Present",
+                "responsibilities": [
+                    "Led a team of developers in the design and implementation of web applications.",
+                    "Developed and maintained both front-end and back-end components of various projects.",
+                    "Collaborated with clients to gather requirements and provide technical guidance."
+                ]
+            },
+            {
+                "title": "Front-End Developer",
+                "company": "Digital Solutions Inc.",
+                "duration": "2008 - 2010",
+                "responsibilities": [
+                    "Developed and maintained user interfaces for web applications.",
+                    "Collaborated with UX/UI designers to implement responsive and user-friendly designs."
+                ]
+            }
+        ],
+        "skills": [
+            "React.js",
+            "Node.js",
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "MongoDB",
+            "Express.js",
+            "RESTful APIs"
+        ],
+        "certifications": [
+            "Full Stack Web Development Certification",
+            "React Developer Certification"
+        ],
+        "phoneNumbers": [
+            "555-666-7777",
+            "888-999-0000"
+        ]
+    },
+    {
+        "id": 4,
+        "personName": "Julia Hills",
+        "image": "Julia.jpeg",
+        "positions": [
+            "Project Manager",
+            "Business Analyst"
+        ],
+        "about": [
+            "Experienced project manager with a focus on business analysis.",
+            "Skilled in leading cross-functional teams to deliver successful projects."
+        ],
+        "interests": [
+            "Cooking",
+            "Hiking",
+            "Gaming"
+        ],
+        "education": {
+            "degree": "Master of Business Administration (MBA)",
+            "institution": "Business University",
+            "graduationYear": "2010"
+        },
+        "experience": [
+            {
+                "title": "Project Manager",
+                "company": "Project Solutions Ltd.",
+                "duration": "2012 - Present",
+                "responsibilities": [
+                    "Led and managed projects from initiation to successful completion.",
+                    "Collaborated with stakeholders to define project scope and objectives.",
+                    "Conducted business analysis to identify opportunities for process improvement."
+                ]
+            },
+            {
+                "title": "Business Analyst",
+                "company": "Tech Innovations Inc.",
+                "duration": "2010 - 2012",
+                "responsibilities": [
+                    "Analyzed business processes and requirements to provide strategic insights.",
+                    "Collaborated with project teams to ensure alignment with business goals.",
+                    "Facilitated workshops to gather and document business requirements."
+                ]
+            }
+        ],
+        "skills": [
+            "Project Management",
+            "Business Analysis",
+            "Stakeholder Engagement",
+            "Process Improvement"
+        ],
+        "certifications": [
+            "Project Management Professional (PMP)",
+            "Certified Business Analyst Professional (CBAP)"
+        ],
+        "phoneNumbers": [
+            "444-555-6666"
+        ]
+    },
+    {
+        "id": 5,
+        "personName": "Daniel Green",
+        "image": "Daniel.jpeg",
+        "positions": [
+            "Marketing Specialist",
+            "Content Creator"
+        ],
+        "about": [
+            "Passionate about creating compelling marketing campaigns.",
+            "Experienced in content creation and social media management."
+        ],
+        "interests": [
+            "Sports",
+            "Movies",
+            "Music"
+        ],
+        "education": {
+            "degree": "Bachelor of Arts in Marketing",
+            "institution": "Marketing College",
+            "graduationYear": "2015"
+        },
+        "experience": [
+            {
+                "title": "Marketing Specialist",
+                "company": "Digital Marketing Experts",
+                "duration": "2017 - Present",
+                "responsibilities": [
+                    "Developed and executed marketing strategies to drive brand awareness.",
+                    "Created engaging content for various digital channels.",
+                    "Analyzed campaign performance and provided recommendations for optimization."
+                ]
+            },
+            {
+                "title": "Content Creator",
+                "company": "Creative Content Studios",
+                "duration": "2015 - 2017",
+                "responsibilities": [
+                    "Conceptualized and produced creative content for marketing campaigns.",
+                    "Managed social media accounts and engaged with the online community.",
+                    "Collaborated with design and video production teams to create multimedia content."
+                ]
+            }
+        ],
+        "skills": [
+            "Digital Marketing",
+            "Content Creation",
+            "Social Media Management",
+            "Marketing Analytics"
+        ],
+        "certifications": [
+            "Digital Marketing Certification",
+            "Content Marketing Specialist"
+        ],
+        "phoneNumbers": [
+            "777-888-9999"
+        ]
+    },
+    {
+        "id": 6,
+        "personName": "Emily Johnson",
+        "image": "Emily.jpeg",
+        "positions": [
+            "UX Designer",
+            "Digital Marketing Specialist"
+        ],
+        "about": [
+            "Over 5 years of experience in UX design and digital marketing.",
+            "Successfully led multiple user-centered design projects.",
+            "Passionate about creating seamless user experiences."
+        ],
+        "interests": [
+            "Traveling",
+            "Photography",
+            "Reading"
+        ],
+        "education": {
+            "degree": "Bachelor of Science in Interaction Design",
+            "institution": "Design University",
+            "graduationYear": "2014"
+        },
+        "experience": [
+            {
+                "title": "UX Designer",
+                "company": "User Experience Solutions",
+                "duration": "2016 - Present",
+                "responsibilities": [
+                    "Led UX design projects from concept to implementation.",
+                    "Conducted user research and usability testing to inform design decisions.",
+                    "Collaborated with development teams to ensure the implementation of user-centric designs."
+                ]
+            },
+            {
+                "title": "Digital Marketing Specialist",
+                "company": "Digital Trends Agency",
+                "duration": "2014 - 2016",
+                "responsibilities": [
+                    "Developed and executed digital marketing strategies for clients.",
+                    "Analyzed digital marketing performance metrics and provided actionable insights.",
+                    "Managed social media campaigns and online advertising efforts."
+                ]
+            }
+        ],
+        "skills": [
+            "UX Design",
+            "Usability Testing",
+            "Digital Marketing",
+            "Interaction Design"
+        ],
+        "certifications": [
+            "Certified UX Designer",
+            "Digital Marketing Professional"
+        ],
+        "phoneNumbers": [
+            "123-987-4567",
+            "765-432-1098"
+        ]
+    },
+    {
+        "id": 7,
+        "personName": "Michael Brown",
+        "image": "Michael.jpeg",
+        "positions": [
+            "Software Engineer",
+            "Machine Learning Specialist"
+        ],
+        "about": [
+            "Experienced software engineer with a focus on machine learning.",
+            "Worked on developing cutting-edge algorithms for AI applications.",
+            "Passionate about exploring the intersection of technology and data science."
+        ],
+        "interests": [
+            "Gaming",
+            "Programming",
+            "AI Research"
+        ],
+        "education": {
+            "degree": "Master of Science in Computer Science",
+            "institution": "Tech University",
+            "graduationYear": "2015"
+        },
+        "experience": [
+            {
+                "title": "Machine Learning Specialist",
+                "company": "Innovative Tech Solutions",
+                "duration": "2017 - Present",
+                "responsibilities": [
+                    "Designed and implemented machine learning algorithms for various applications.",
+                    "Collaborated with cross-functional teams to integrate AI solutions into products.",
+                    "Stayed updated on the latest advancements in machine learning and AI research."
+                ]
+            },
+            {
+                "title": "Software Engineer",
+                "company": "Tech Innovators Inc.",
+                "duration": "2015 - 2017",
+                "responsibilities": [
+                    "Developed software solutions for diverse projects, focusing on efficiency and reliability.",
+                    "Collaborated with software architects to design scalable and maintainable systems.",
+                    "Participated in code reviews and provided mentorship to junior team members."
+                ]
+            }
+        ],
+        "skills": [
+            "Machine Learning",
+            "Software Development",
+            "Python",
+            "Deep Learning",
+            "Algorithm Design"
+        ],
+        "certifications": [
+            "Certified Machine Learning Engineer",
+            "Professional Software Developer (PSD)"
+        ],
+        "phoneNumbers": [
+            "111-333-5555"
+        ]
+    },
+    {
+        "id": 8,
+        "personName": "Sophie Turner",
+        "image": "Sophie.jpeg",
+        "positions": [
+            "Graphic Designer",
+            "Brand Strategist"
+        ],
+        "about": [
+            "Creative graphic designer with a keen eye for visual storytelling.",
+            "Experienced in developing brand strategies that resonate with audiences."
+        ],
+        "interests": [
+            "Art",
+            "Design",
+            "Camping"
+        ],
+        "education": {
+            "degree": "Bachelor of Fine Arts in Graphic Design",
+            "institution": "Art College",
+            "graduationYear": "2013"
+        },
+        "experience": [
+            {
+                "title": "Brand Strategist",
+                "company": "Creative Branding Agency",
+                "duration": "2015 - Present",
+                "responsibilities": [
+                    "Developed and implemented brand strategies to enhance client brand identities.",
+                    "Collaborated with design teams to create visually appealing and effective designs.",
+                    "Conducted market research to identify design trends and consumer preferences."
+                ]
+            },
+            {
+                "title": "Graphic Designer",
+                "company": "Design Studio XYZ",
+                "duration": "2013 - 2015",
+                "responsibilities": [
+                    "Designed graphics for various clients, ensuring brand consistency and visual appeal.",
+                    "Collaborated with clients to understand design requirements and expectations.",
+                    "Produced visual content for both digital and print platforms."
+                ]
+            }
+        ],
+        "skills": [
+            "Graphic Design",
+            "Brand Strategy",
+            "Visual Communication",
+            "Adobe Creative Suite"
+        ],
+        "certifications": [
+            "Certified Brand Strategist",
+            "Graphic Design Professional"
+        ],
+        "phoneNumbers": [
+            "444-888-2222",
+            "999-111-0000"
+        ]
+    },
+    {
+        "id": 9,
+        "personName": "Ryan Mitchell",
+        "image": "Ryan.jpeg",
+        "positions": [
+            "Financial Analyst",
+            "Investment Consultant"
+        ],
+        "about": [
+            "Certified financial analyst with expertise in investment consulting.",
+            "Analyzed market trends to provide strategic financial recommendations."
+        ],
+        "interests": [
+            "Stock Market",
+            "Traveling",
+            "Fitness"
+        ],
+        "education": {
+            "degree": "Bachelor of Science in Finance",
+            "institution": "Finance University",
+            "graduationYear": "2010"
+        },
+        "experience": [
+            {
+                "title": "Investment Consultant",
+                "company": "Financial Solutions Ltd.",
+                "duration": "2012 - Present",
+                "responsibilities": [
+                    "Provided financial advice and investment recommendations to clients.",
+                    "Conducted market research and analysis to identify investment opportunities.",
+                    "Monitored and assessed the performance of investment portfolios."
+                ]
+            },
+            {
+                "title": "Financial Analyst",
+                "company": "Capital Investments Corp.",
+                "duration": "2010 - 2012",
+                "responsibilities": [
+                    "Analyzed financial data and market trends to support investment decisions.",
+                    "Prepared financial reports and presentations for stakeholders.",
+                    "Provided insights into budgeting and financial planning processes."
+                ]
+            }
+        ],
+        "skills": [
+            "Financial Analysis",
+            "Investment Consulting",
+            "Risk Management",
+            "Budgeting",
+            "Financial Modeling"
+        ],
+        "certifications": [
+            "Chartered Financial Analyst (CFA)",
+            "Certified Investment Management Analyst (CIMA)"
+        ],
+        "phoneNumbers": [
+            "666-999-3333"
+        ]
+    },
+    {
+        "id": 10,
+        "personName": "Isabelle Garcia",
+        "image": "Isabelle.jpeg",
+        "positions": [
+            "Event Planner",
+            "Public Relations Specialist"
+        ],
+        "about": [
+            "Professional event planner with a focus on creating memorable experiences.",
+            "Skilled in public relations to enhance brand image and communication."
+        ],
+        "interests": [
+            "Event Planning",
+            "Networking",
+            "Fashion"
+        ],
+        "education": {
+            "degree": "Bachelor of Arts in Event Management",
+            "institution": "Event University",
+            "graduationYear": "2014"
+        },
+        "experience": [
+            {
+                "title": "Event Planner",
+                "company": "Memorable Events Agency",
+                "duration": "2016 - Present",
+                "responsibilities": [
+                    "Planned and executed a wide range of events, from corporate conferences to weddings.",
+                    "Collaborated with clients to understand their event goals and visions.",
+                    "Managed vendor relationships and negotiated contracts for event services."
+                ]
+            },
+            {
+                "title": "Public Relations Specialist",
+                "company": "PR Excellence Firm",
+                "duration": "2014 - 2016",
+                "responsibilities": [
+                    "Developed and implemented public relations strategies to enhance brand image.",
+                    "Managed media relations and facilitated communication between clients and the public.",
+                    "Drafted press releases, articles, and other communication materials."
+                ]
+            }
+        ],
+        "skills": [
+            "Event Planning",
+            "Public Relations",
+            "Communication",
+            "Negotiation",
+            "Vendor Management"
+        ],
+        "certifications": [
+            "Certified Event Planner",
+            "Public Relations Professional (PRP)"
+        ],
+        "phoneNumbers": [
+            "333-777-1111"
+        ]
+    }
+]
